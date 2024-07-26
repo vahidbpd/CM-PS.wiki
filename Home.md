@@ -1,1 +1,1 @@
-Welcome to the CM-PS wiki!
+Welcome to the ClinicManagementSoftware Project Story wiki!
